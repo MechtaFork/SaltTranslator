@@ -1,7 +1,7 @@
 # Changelog
 
 What changed for the user in each release. The full text of each release, in English and
-Russian, is on the [releases page](https://github.com/ALEXalesha/SaltTranslator/releases).
+Russian, is on the [releases page](https://github.com/MechtaFork/SaltTranslator/releases).
 
 ## 1.1.0 - 2026-09-24 - The window opens where and how large it was closed
 
